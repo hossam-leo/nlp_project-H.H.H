@@ -1,0 +1,15 @@
+﻿item,kind,before,after,change
+Tatweel (ـ),artifact,110,0,-110
+Asterisks (*),artifact,2,0,-2
+Square brackets,artifact,4,0,-4
+"Latin commas (,)",artifact,9,0,-9
+Lone Latin letter,artifact,1,0,-1
+Space before punctuation,artifact,4693,0,-4693
+Punctuation glued to next word,artifact,1727,0,-1727
+Closing quote glued to next word*,artifact,466,0,-466
+Arabic letters,content,11009180,11009166,-14
+Diacritics,content,141067,141067,0
+Double quotes,content,32717,32717,0
+Digits,content,468,466,-2
+End markers,content,4833,4833,0
+Words,content,2529084,2526477,-2607

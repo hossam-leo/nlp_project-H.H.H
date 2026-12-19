@@ -1,0 +1,298 @@
+{
+  "settings": {
+    "max_new_tokens": 220,
+    "temperature": 0.8,
+    "top_p": 0.92,
+    "top_k": 50,
+    "repetition_penalty": 1.05,
+    "no_repeat_ngram_size": 4,
+    "seed": null,
+    "arabic_only": true,
+    "science_fact": true
+  },
+  "seeds": [
+    1234,
+    5678
+  ],
+  "n_prompts": 28,
+  "n_validation_stories": 1200,
+  "topic_familiarity": {
+    "رحلة إلى القمر": 4,
+    "قطة صغيرة تحب البحر": 0,
+    "الصداقة بين فيل وفأر": 0,
+    "النحلة والعسل": 9,
+    "المطر والغيوم": 5,
+    "ولد شجاع يخاف من الظلام": 0,
+    "شجرة التفاح في الحديقة": 4,
+    "الأمانة": 0,
+    "روبوت يتعلم الرسم": 0,
+    "سمكة ذهبية في حوض صغير": 0,
+    "أول يوم في المدرسة": 6,
+    "مزارع وبقرته": 0,
+    "الديناصورات": 4,
+    "رحلة بالقطار إلى الجبل": 0,
+    "الكذب": 10,
+    "عيد ميلاد الجدة": 1
+  },
+  "baseline": {
+    "model_label": "Baseline (not fine-tuned): Qwen/Qwen3-0.6B-Base",
+    "validation_likelihood_with_topic": {
+      "nll_nats": 432177.32064819336,
+      "tokens": 163425,
+      "chars": 409793,
+      "loss": 2.6444994379574323,
+      "perplexity": 14.076397209183462,
+      "bits_per_char": 1.5215000677996648,
+      "tokens_per_char": 0.39879890578902033
+    },
+    "validation_likelihood_story_prefix_only": {
+      "nll_nats": 436944.76483154297,
+      "tokens": 163425,
+      "chars": 409793,
+      "loss": 2.673671499657598,
+      "perplexity": 14.493082978709296,
+      "bits_per_char": 1.5382840735807137,
+      "tokens_per_char": 0.39879890578902033
+    },
+    "generation": {
+      "continue": {
+        "words": 75.375,
+        "new_tokens": 190.0417,
+        "distinct_1": 0.8884,
+        "distinct_2": 0.9934,
+        "repeated_trigram_ratio": 0.0012,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 0.2917,
+        "science_tail_in_raw": 0.0,
+        "judge_perplexity": 14.33,
+        "train_8gram_copy_rate": 0.0,
+        "seconds": 8.1175,
+        "tokens_per_second": 23.3886,
+        "corpus_distinct_2": 0.9658
+      },
+      "generate": {
+        "words": 79.9062,
+        "new_tokens": 209.7188,
+        "distinct_1": 0.8819,
+        "distinct_2": 0.9898,
+        "repeated_trigram_ratio": 0.0003,
+        "arabic_share": 0.9998,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 0.1875,
+        "keyword_recall": 0.4141,
+        "topic_top1": 0.9062,
+        "topic_rank": 1.1875,
+        "science_tail_in_raw": 0.0,
+        "judge_perplexity": 12.873,
+        "train_8gram_copy_rate": 0.0,
+        "seconds": 8.9469,
+        "tokens_per_second": 23.4354,
+        "corpus_distinct_2": 0.9675
+      },
+      "all": {
+        "words": 77.9643,
+        "new_tokens": 201.2857,
+        "distinct_1": 0.8847,
+        "distinct_2": 0.9914,
+        "repeated_trigram_ratio": 0.0007,
+        "arabic_share": 0.9999,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 0.2321,
+        "keyword_recall": 0.4141,
+        "topic_top1": 0.9062,
+        "topic_rank": 1.1875,
+        "science_tail_in_raw": 0.0,
+        "judge_perplexity": 13.4974,
+        "train_8gram_copy_rate": 0.0,
+        "seconds": 8.5914,
+        "tokens_per_second": 23.4154,
+        "corpus_distinct_2": 0.9524
+      },
+      "generate:extra topic": {
+        "keyword_recall": 0.3021,
+        "topic_top1": 0.875,
+        "topic_rank": 1.3125
+      },
+      "generate:requested topic": {
+        "keyword_recall": 0.526,
+        "topic_top1": 0.9375,
+        "topic_rank": 1.0625
+      }
+    }
+  },
+  "v1": {
+    "model_label": "Fine-tuned: Qwen/Qwen3-0.6B-Base + LoRA (/kaggle/working/project/models/arabic-story-qwen3-lora)",
+    "validation_likelihood_with_topic": {
+      "nll_nats": 317398.05078125,
+      "tokens": 163425,
+      "chars": 409793,
+      "loss": 1.9421633824766713,
+      "perplexity": 6.973821706551795,
+      "bits_per_char": 1.1174143868976112,
+      "tokens_per_char": 0.39879890578902033
+    },
+    "validation_likelihood_story_prefix_only": {
+      "nll_nats": 321988.5281982422,
+      "tokens": 163425,
+      "chars": 409793,
+      "loss": 1.9702525819075551,
+      "perplexity": 7.172487900247807,
+      "bits_per_char": 1.1335753730657678,
+      "tokens_per_char": 0.39879890578902033
+    },
+    "generation": {
+      "continue": {
+        "words": 39.6667,
+        "new_tokens": 139.7083,
+        "distinct_1": 0.9366,
+        "distinct_2": 0.997,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 1.0,
+        "science_tail_in_raw": 0.9583,
+        "judge_perplexity": 18.5541,
+        "train_8gram_copy_rate": 0.0,
+        "seconds": 6.0162,
+        "tokens_per_second": 23.2388,
+        "corpus_distinct_2": 0.9494
+      },
+      "generate": {
+        "words": 57.8125,
+        "new_tokens": 176.25,
+        "distinct_1": 0.8872,
+        "distinct_2": 0.9967,
+        "repeated_trigram_ratio": 0.0004,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 1.0,
+        "keyword_recall": 0.4505,
+        "topic_top1": 0.6562,
+        "topic_rank": 2.0312,
+        "science_tail_in_raw": 0.9688,
+        "judge_perplexity": 12.8676,
+        "train_8gram_copy_rate": 0.0222,
+        "seconds": 7.5947,
+        "tokens_per_second": 23.2015,
+        "corpus_distinct_2": 0.8179
+      },
+      "all": {
+        "words": 50.0357,
+        "new_tokens": 160.5893,
+        "distinct_1": 0.9083,
+        "distinct_2": 0.9968,
+        "repeated_trigram_ratio": 0.0002,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 1.0,
+        "keyword_recall": 0.4505,
+        "topic_top1": 0.6562,
+        "topic_rank": 2.0312,
+        "science_tail_in_raw": 0.9643,
+        "judge_perplexity": 15.3046,
+        "train_8gram_copy_rate": 0.0127,
+        "seconds": 6.9182,
+        "tokens_per_second": 23.2175,
+        "corpus_distinct_2": 0.8339
+      },
+      "generate:extra topic": {
+        "keyword_recall": 0.3854,
+        "topic_top1": 0.5625,
+        "topic_rank": 2.5625
+      },
+      "generate:requested topic": {
+        "keyword_recall": 0.5156,
+        "topic_top1": 0.75,
+        "topic_rank": 1.5
+      }
+    }
+  },
+  "v2": {
+    "model_label": "Fine-tuned: Qwen/Qwen3-0.6B-Base + LoRA (/kaggle/working/project/models/arabic-story-qwen3-lora-v2)",
+    "validation_likelihood_with_topic": {
+      "nll_nats": 268052.74697875977,
+      "tokens": 163425,
+      "chars": 409793,
+      "loss": 1.6402187362934666,
+      "perplexity": 5.156297258240974,
+      "bits_per_char": 0.9436919829350936,
+      "tokens_per_char": 0.39879890578902033
+    },
+    "validation_likelihood_story_prefix_only": {
+      "nll_nats": 273634.0046081543,
+      "tokens": 163425,
+      "chars": 409793,
+      "loss": 1.6743705345458424,
+      "perplexity": 5.335435619424866,
+      "bits_per_char": 0.9633410562571152,
+      "tokens_per_char": 0.39879890578902033
+    },
+    "generation": {
+      "continue": {
+        "words": 36.0,
+        "new_tokens": 81.9167,
+        "distinct_1": 0.9265,
+        "distinct_2": 0.9953,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 1.0,
+        "science_tail_in_raw": 0.0,
+        "judge_perplexity": 18.3098,
+        "train_8gram_copy_rate": 0.0,
+        "seconds": 3.5787,
+        "tokens_per_second": 22.8833,
+        "corpus_distinct_2": 0.9405
+      },
+      "generate": {
+        "words": 59.125,
+        "new_tokens": 128.4062,
+        "distinct_1": 0.882,
+        "distinct_2": 0.9962,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 1.0,
+        "keyword_recall": 0.5807,
+        "topic_top1": 0.8125,
+        "topic_rank": 1.4375,
+        "science_tail_in_raw": 0.0,
+        "judge_perplexity": 12.5887,
+        "train_8gram_copy_rate": 0.0129,
+        "seconds": 5.5737,
+        "tokens_per_second": 23.0353,
+        "corpus_distinct_2": 0.8538
+      },
+      "all": {
+        "words": 49.2143,
+        "new_tokens": 108.4821,
+        "distinct_1": 0.9011,
+        "distinct_2": 0.9958,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 1.0,
+        "keyword_recall": 0.5807,
+        "topic_top1": 0.8125,
+        "topic_rank": 1.4375,
+        "science_tail_in_raw": 0.0,
+        "judge_perplexity": 15.0406,
+        "train_8gram_copy_rate": 0.0074,
+        "seconds": 4.7188,
+        "tokens_per_second": 22.9702,
+        "corpus_distinct_2": 0.8548
+      },
+      "generate:extra topic": {
+        "keyword_recall": 0.5104,
+        "topic_top1": 0.8125,
+        "topic_rank": 1.5
+      },
+      "generate:requested topic": {
+        "keyword_recall": 0.651,
+        "topic_top1": 0.8125,
+        "topic_rank": 1.375
+      }
+    }
+  }
+}

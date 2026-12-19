@@ -1,0 +1,16 @@
+﻿rule,description,stories_changed,percent_of_stories
+R01,Unicode NFC normalization,51,0.17
+R02,Remove invisible / control characters,0,0.0
+R03,Remove URLs,0,0.0
+R04,Remove HTML tags,0,0.0
+R05,Remove tatweel (rejoin detached prefix),104,0.35
+R06,Remove stray asterisks,1,0.0
+R07,Remove bracketed picture/page references,1,0.0
+R08,Other square brackets -> parentheses,1,0.0
+R09,Remove lone Latin letter (translation leftover),1,0.0
+R10,Latin comma -> Arabic comma,7,0.02
+R11,Remove space before punctuation,2185,7.28
+R12,Add space after glued punctuation,1264,4.21
+R13,Spacing at quote boundaries,341,1.14
+R14,Remove characters outside allowed set,0,0.0
+R15,Normalize whitespace,1,0.0

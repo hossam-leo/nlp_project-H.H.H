@@ -1,0 +1,106 @@
+{
+  "settings": {
+    "max_new_tokens": 220,
+    "temperature": 0.8,
+    "top_p": 0.92,
+    "top_k": 50,
+    "repetition_penalty": 1.05,
+    "no_repeat_ngram_size": 3,
+    "seed": null,
+    "arabic_only": true,
+    "science_fact": true
+  },
+  "seeds": [
+    1234,
+    5678
+  ],
+  "n_prompts": 28,
+  "n_validation_stories": 1200,
+  "topic_familiarity": {
+    "رحلة إلى القمر": 4,
+    "قطة صغيرة تحب البحر": 0,
+    "الصداقة بين فيل وفأر": 0,
+    "النحلة والعسل": 9,
+    "المطر والغيوم": 5,
+    "ولد شجاع يخاف من الظلام": 0,
+    "شجرة التفاح في الحديقة": 4,
+    "الأمانة": 0,
+    "روبوت يتعلم الرسم": 0,
+    "سمكة ذهبية في حوض صغير": 0,
+    "أول يوم في المدرسة": 6,
+    "مزارع وبقرته": 0,
+    "الديناصورات": 4,
+    "رحلة بالقطار إلى الجبل": 0,
+    "الكذب": 10,
+    "عيد ميلاد الجدة": 1
+  },
+  "v2": {
+    "model_label": "Fine-tuned: Qwen/Qwen3-0.6B-Base + LoRA (/kaggle/working/project/models/arabic-story-qwen3-lora-v2)",
+    "generation": {
+      "continue": {
+        "words": 39.3333,
+        "new_tokens": 89.4167,
+        "distinct_1": 0.9345,
+        "distinct_2": 0.9978,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 1.0,
+        "science_tail_in_raw": 0.0,
+        "judge_perplexity": 20.3788,
+        "train_8gram_copy_rate": 0.0,
+        "seconds": 3.8692,
+        "tokens_per_second": 23.1121,
+        "corpus_distinct_2": 0.9511
+      },
+      "generate": {
+        "words": 57.9375,
+        "new_tokens": 122.5,
+        "distinct_1": 0.8891,
+        "distinct_2": 1.0,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 1.0,
+        "keyword_recall": 0.4922,
+        "topic_top1": 0.7812,
+        "topic_rank": 1.8438,
+        "science_tail_in_raw": 0.0,
+        "judge_perplexity": 14.3078,
+        "train_8gram_copy_rate": 0.0149,
+        "seconds": 5.2938,
+        "tokens_per_second": 23.1336,
+        "corpus_distinct_2": 0.8546
+      },
+      "all": {
+        "words": 49.9643,
+        "new_tokens": 108.3214,
+        "distinct_1": 0.9086,
+        "distinct_2": 0.9991,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "stopped_by_eos": 1.0,
+        "keyword_recall": 0.4922,
+        "topic_top1": 0.7812,
+        "topic_rank": 1.8438,
+        "science_tail_in_raw": 0.0,
+        "judge_perplexity": 16.9097,
+        "train_8gram_copy_rate": 0.0085,
+        "seconds": 4.6832,
+        "tokens_per_second": 23.1244,
+        "corpus_distinct_2": 0.8589
+      },
+      "generate:extra topic": {
+        "keyword_recall": 0.3542,
+        "topic_top1": 0.8125,
+        "topic_rank": 1.875
+      },
+      "generate:requested topic": {
+        "keyword_recall": 0.6302,
+        "topic_top1": 0.75,
+        "topic_rank": 1.8125
+      }
+    }
+  }
+}

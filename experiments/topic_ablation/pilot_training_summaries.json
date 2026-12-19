@@ -1,0 +1,80 @@
+{
+  "A_keywords_d0.5": {
+    "val_loss_before": 2.622,
+    "val_loss_after": 1.9568,
+    "train_minutes": 9.25,
+    "global_steps": 125,
+    "data": {
+      "train_examples": 2000,
+      "val_examples": 300,
+      "train_with_topic": 1031,
+      "token_length_median": 149,
+      "token_length_max": 197,
+      "truncated_train": 0,
+      "truncated_val": 0,
+      "train_target_tokens": 272906,
+      "example_topics": [
+        "لوسي، إنجازا، فرعين",
+        null,
+        null,
+        null,
+        "الفراشة، الدها، فراشة",
+        "الباندا، باندا، يختبئ",
+        "وبوب، سام، متعبين",
+        null
+      ]
+    }
+  },
+  "B_natural_d0.5": {
+    "val_loss_before": 2.6579,
+    "val_loss_after": 1.9915,
+    "train_minutes": 9.16,
+    "global_steps": 125,
+    "data": {
+      "train_examples": 2000,
+      "val_examples": 300,
+      "train_with_topic": 1010,
+      "token_length_median": 147,
+      "token_length_max": 191,
+      "truncated_train": 0,
+      "truncated_val": 0,
+      "train_target_tokens": 272906,
+      "example_topics": [
+        "فتاة صغيرة",
+        null,
+        null,
+        "المرآة، المقص",
+        "فراشة جميلة",
+        null,
+        null,
+        "الخطاف والبركة"
+      ]
+    }
+  },
+  "C_natural_d0.25": {
+    "val_loss_before": 2.6393,
+    "val_loss_after": 1.9658,
+    "train_minutes": 9.18,
+    "global_steps": 125,
+    "data": {
+      "train_examples": 2000,
+      "val_examples": 300,
+      "train_with_topic": 1500,
+      "token_length_median": 149,
+      "token_length_max": 192,
+      "truncated_train": 0,
+      "truncated_val": 0,
+      "train_target_tokens": 272906,
+      "example_topics": [
+        "فتاة صغيرة",
+        "شخصية حكيمة جدا والمميزة",
+        "السماء، الرعد",
+        "رجل",
+        null,
+        null,
+        "الصراع والحمل",
+        null
+      ]
+    }
+  }
+}

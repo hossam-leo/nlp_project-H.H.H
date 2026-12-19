@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Large / regenerable artifacts
+data/raw/*.csv
+models/**/checkpoints/
+models/smoke_test/
+experiments/**/checkpoints/
+backups/
+models/**/optimizer.pt
+colab_bundle.zip
+*.zip
+
+# Gradio / OS
+.gradio/
+flagged/
+.DS_Store
+Thumbs.db
+
+# Kept locally, not uploaded (see README: regenerate with python -m src.dataset_v2)
+experiments/topic_ablation_local_p620_partial/
+experiments/**/adapter_model.safetensors
+experiments/**/tokenizer.json
+data/v2/all_stories_classified.csv
+*.rar
+experiments_topic_ablation.log

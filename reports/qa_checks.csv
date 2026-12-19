@@ -1,0 +1,31 @@
+﻿check,result,detail
+Cleaned_Arabic_Stories.csv: loads with expected columns,PASS,2500 rows × 7 cols
+Cleaned_Arabic_Stories.csv: no missing values,PASS,missing = 0
+Cleaned_Arabic_Stories.csv: no empty cleaned_text,PASS,
+Cleaned_Arabic_Stories.csv: no duplicate cleaned_text,PASS,duplicates = 0
+Cleaned_Arabic_Stories.csv: no duplicates by normalized key,PASS,duplicates = 0
+Cleaned_Arabic_Stories.csv: no tatweel in cleaned_text,PASS,
+Cleaned_Arabic_Stories.csv: Arabic text intact after reload,PASS,
+train.csv: loads with expected columns,PASS,2250 rows × 7 cols
+train.csv: no missing values,PASS,missing = 0
+train.csv: no empty cleaned_text,PASS,
+train.csv: no duplicate cleaned_text,PASS,duplicates = 0
+train.csv: no duplicates by normalized key,PASS,duplicates = 0
+train.csv: no tatweel in cleaned_text,PASS,
+train.csv: Arabic text intact after reload,PASS,
+validation.csv: loads with expected columns,PASS,250 rows × 7 cols
+validation.csv: no missing values,PASS,missing = 0
+validation.csv: no empty cleaned_text,PASS,
+validation.csv: no duplicate cleaned_text,PASS,duplicates = 0
+validation.csv: no duplicates by normalized key,PASS,duplicates = 0
+validation.csv: no tatweel in cleaned_text,PASS,
+validation.csv: Arabic text intact after reload,PASS,
+Full dataset has exactly SAMPLE_SIZE rows,PASS,2500 rows
+Split sizes are 90% / 10%,PASS,"train 2250, validation 250"
+train + validation = full dataset,PASS,
+Splits together contain exactly the full set of story_ids,PASS,
+No story_id in both splits,PASS,
+No identical cleaned_text in both splits,PASS,
+No normalized-key duplicate across splits,PASS,
+original_text matches the source dataset exactly,PASS,
+All EDA plots saved,PASS,9/9 found

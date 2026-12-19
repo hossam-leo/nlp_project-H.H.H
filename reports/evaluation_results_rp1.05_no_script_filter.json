@@ -1,0 +1,124 @@
+{
+  "settings": {
+    "max_new_tokens": 200,
+    "temperature": 0.8,
+    "top_p": 0.92,
+    "top_k": 50,
+    "repetition_penalty": 1.05,
+    "no_repeat_ngram_size": 4,
+    "seed": null
+  },
+  "n_val_stories": 250,
+  "baseline": {
+    "model_label": "Baseline (not fine-tuned): Qwen/Qwen3-0.6B-Base",
+    "validation_likelihood": {
+      "nll_nats": 127987.33721923828,
+      "tokens": 46182,
+      "chars": 117069,
+      "loss": 2.7713684383361112,
+      "perplexity": 15.98048736543956,
+      "bits_per_char": 1.5772467237507668,
+      "tokens_per_char": 0.39448530353893857
+    },
+    "validation_likelihood_story_prefix_only": {
+      "nll_nats": 130102.7744140625,
+      "tokens": 46182,
+      "chars": 117069,
+      "loss": 2.8171749689069876,
+      "perplexity": 16.729522430701508,
+      "bits_per_char": 1.6033162276355266,
+      "tokens_per_char": 0.39448530353893857
+    },
+    "generation": {
+      "continue": {
+        "words": 84.0,
+        "distinct_1": 0.8685,
+        "distinct_2": 0.986,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "keyword_recall": 0.16,
+        "train_8gram_copy_rate": 0.0,
+        "seconds": 12.796
+      },
+      "generate": {
+        "words": 77.5,
+        "distinct_1": 0.8947,
+        "distinct_2": 0.9963,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 0.9987,
+        "complete_ending": 0.9,
+        "keyword_recall": 0.3417,
+        "train_8gram_copy_rate": 0.0,
+        "seconds": 12.683
+      },
+      "all": {
+        "words": 80.75,
+        "distinct_1": 0.8816,
+        "distinct_2": 0.9911,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 0.9993,
+        "complete_ending": 0.95,
+        "keyword_recall": 0.2508,
+        "train_8gram_copy_rate": 0.0,
+        "seconds": 12.7395
+      }
+    }
+  },
+  "finetuned": {
+    "model_label": "Fine-tuned: Qwen/Qwen3-0.6B-Base + LoRA (D:\\nlp_task\\models\\arabic-story-qwen3-lora)",
+    "validation_likelihood": {
+      "nll_nats": 62296.25784301758,
+      "tokens": 46182,
+      "chars": 117069,
+      "loss": 1.348929406327521,
+      "perplexity": 3.853298005177341,
+      "bits_per_char": 0.7677053896083647,
+      "tokens_per_char": 0.39448530353893857
+    },
+    "validation_likelihood_story_prefix_only": {
+      "nll_nats": 64567.3102722168,
+      "tokens": 46182,
+      "chars": 117069,
+      "loss": 1.398105544849006,
+      "perplexity": 4.0475248447619325,
+      "bits_per_char": 0.7956926114792661,
+      "tokens_per_char": 0.39448530353893857
+    },
+    "generation": {
+      "continue": {
+        "words": 49.0,
+        "distinct_1": 0.9463,
+        "distinct_2": 1.0,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 1.0,
+        "complete_ending": 1.0,
+        "keyword_recall": 0.141,
+        "train_8gram_copy_rate": 0.2656,
+        "seconds": 7.412
+      },
+      "generate": {
+        "words": 73.6,
+        "distinct_1": 0.8993,
+        "distinct_2": 0.9973,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 0.9961,
+        "complete_ending": 1.0,
+        "keyword_recall": 0.65,
+        "train_8gram_copy_rate": 0.1087,
+        "seconds": 10.008
+      },
+      "all": {
+        "words": 61.3,
+        "distinct_1": 0.9228,
+        "distinct_2": 0.9986,
+        "repeated_trigram_ratio": 0.0,
+        "arabic_share": 0.998,
+        "complete_ending": 1.0,
+        "keyword_recall": 0.3955,
+        "train_8gram_copy_rate": 0.1871,
+        "seconds": 8.71
+      }
+    }
+  }
+}

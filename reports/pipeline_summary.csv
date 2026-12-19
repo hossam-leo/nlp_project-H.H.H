@@ -1,0 +1,7 @@
+﻿stage,rows,change vs previous stage,share of sampled data
+Raw dataset (Hugging Face 'train' split),30000,,
+After removing empty records and exact duplicates (before cleaning),30000,+0,
+"After cleaning (non-empty, unique by normalized key)",30000,+0,
+After sampling,2500,"-27,500",
+Train split,2250,,90%
+Validation split,250,,10%

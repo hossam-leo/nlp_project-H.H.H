@@ -1,0 +1,26 @@
+# Data preparation
+datasets>=2.14
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+arabic-reshaper>=3.0
+python-bidi>=0.4
+
+# Model (install torch first for your hardware, see README)
+torch>=2.2
+transformers>=4.51
+peft>=0.13
+accelerate>=1.0
+
+# Application and tests
+gradio>=5.0
+pytest>=8.0
+
+# Notebooks
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.0
+
+# Versions used for the reported results (Windows, Python 3.12):
+# torch 2.14.1+cu126, transformers 5.27.1, peft 0.22.0, gradio 6.34.0, datasets 5.2.0, pandas 3.1.2

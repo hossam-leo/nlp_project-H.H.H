@@ -1,0 +1,72 @@
+{
+ "rp1.0_ng4": {
+  "continue": {
+   "words": 48.8,
+   "distinct_1": 0.9327,
+   "distinct_2": 1.0,
+   "repeated_trigram_ratio": 0.0,
+   "arabic_share": 1.0,
+   "complete_ending": 1.0,
+   "keyword_recall": 0.1602,
+   "train_8gram_copy_rate": 0.1645,
+   "seconds": 7.028
+  },
+  "generate": {
+   "words": 73.4,
+   "distinct_1": 0.8562,
+   "distinct_2": 0.9868,
+   "repeated_trigram_ratio": 0.0017,
+   "arabic_share": 0.9887,
+   "complete_ending": 1.0,
+   "keyword_recall": 0.7167,
+   "train_8gram_copy_rate": 0.0941,
+   "seconds": 9.542
+  },
+  "all": {
+   "words": 61.1,
+   "distinct_1": 0.8944,
+   "distinct_2": 0.9934,
+   "repeated_trigram_ratio": 0.0008,
+   "arabic_share": 0.9943,
+   "complete_ending": 1.0,
+   "keyword_recall": 0.4384,
+   "train_8gram_copy_rate": 0.1293,
+   "seconds": 8.285
+  }
+ },
+ "rp1.05_ng4": {
+  "continue": {
+   "words": 49.0,
+   "distinct_1": 0.9463,
+   "distinct_2": 1.0,
+   "repeated_trigram_ratio": 0.0,
+   "arabic_share": 1.0,
+   "complete_ending": 1.0,
+   "keyword_recall": 0.141,
+   "train_8gram_copy_rate": 0.2656,
+   "seconds": 6.866
+  },
+  "generate": {
+   "words": 73.6,
+   "distinct_1": 0.8993,
+   "distinct_2": 0.9973,
+   "repeated_trigram_ratio": 0.0,
+   "arabic_share": 0.9961,
+   "complete_ending": 1.0,
+   "keyword_recall": 0.65,
+   "train_8gram_copy_rate": 0.1087,
+   "seconds": 9.169
+  },
+  "all": {
+   "words": 61.3,
+   "distinct_1": 0.9228,
+   "distinct_2": 0.9986,
+   "repeated_trigram_ratio": 0.0,
+   "arabic_share": 0.998,
+   "complete_ending": 1.0,
+   "keyword_recall": 0.3955,
+   "train_8gram_copy_rate": 0.1871,
+   "seconds": 8.0175
+  }
+ }
+}

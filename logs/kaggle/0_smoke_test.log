@@ -1,0 +1,63 @@
+Data: {"train_examples": 16, "val_examples": 8, "train_with_topic": 7, "token_length_median": 146, "token_length_max": 166, "truncated_train": 0, "truncated_val": 0, "train_target_tokens": 2149, "example_topics": ["فتاة صغيرة", null, null, "المرآة، المقص", "فراشة جميلة", null, null, "الخطاف والبركة"]}
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   0%|          | 1/310 [00:00<02:25,  2.13it/s]Loading weights:  79%|███████▉  | 246/310 [00:00<00:00, 564.56it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 461.97it/s]
+Trainable parameters: 10,092,544 / 606,142,464 (1.67%)
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 2002.05it/s]
+Validation loss before fine-tuning: 2.7588
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:03<00:06,  3.18s/it]
+  0%|          | 0/1 [00:00<?, ?it/s][A                                             
+                                     [A 33%|███▎      | 1/3 [00:03<00:06,  3.18s/it]
+100%|██████████| 1/1 [00:00<00:00, 1698.79it/s][A
+                                               [AWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ 67%|██████▋   | 2/3 [00:07<00:03,  3.68s/it]{'eval_loss': '2.759', 'eval_model_preparation_time': '0.0223', 'eval_runtime': '0.5968', 'eval_samples_per_second': '13.4', 'eval_steps_per_second': '1.676', 'epoch': '1'}
+
+  0%|          | 0/1 [00:00<?, ?it/s][A                                             
+                                     [A 67%|██████▋   | 2/3 [00:07<00:03,  3.68s/it]
+100%|██████████| 1/1 [00:00<00:00, 1913.46it/s][A
+                                               [A100%|██████████| 3/3 [00:11<00:00,  3.75s/it]                                             100%|██████████| 3/3 [00:11<00:00,  3.75s/it]{'eval_loss': '2.673', 'eval_model_preparation_time': '0.0223', 'eval_runtime': '0.6063', 'eval_samples_per_second': '13.2', 'eval_steps_per_second': '1.649', 'epoch': '2'}
+{'loss': '2.499', 'grad_norm': '1.071', 'learning_rate': '0.0001', 'epoch': '3'}
+
+  0%|          | 0/1 [00:00<?, ?it/s][A                                             
+                                     [A100%|██████████| 3/3 [00:11<00:00,  3.75s/it]
+100%|██████████| 1/1 [00:00<00:00, 1880.85it/s][A
+                                               [A                                             100%|██████████| 3/3 [00:11<00:00,  3.75s/it]100%|██████████| 3/3 [00:12<00:00,  4.02s/it]
+{'eval_loss': '2.657', 'eval_model_preparation_time': '0.0223', 'eval_runtime': '0.6114', 'eval_samples_per_second': '13.09', 'eval_steps_per_second': '1.636', 'epoch': '3'}
+{'train_runtime': '12', 'train_samples_per_second': '4.001', 'train_steps_per_second': '0.25', 'train_loss': '2.499', 'epoch': '3'}
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 2702.52it/s]
+{
+  "data": {
+    "train_examples": 16,
+    "val_examples": 8,
+    "train_with_topic": 7,
+    "token_length_median": 146,
+    "token_length_max": 166,
+    "truncated_train": 0,
+    "truncated_val": 0,
+    "train_target_tokens": 2149,
+    "example_topics": [
+      "فتاة صغيرة",
+      null,
+      null,
+      "المرآة، المقص",
+      "فراشة جميلة",
+      null,
+      null,
+      "الخطاف والبركة"
+    ]
+  },
+  "trainable_params": 10092544,
+  "total_params": 606142464,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "precision": "fp16-mixed",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "python": "3.13.16",
+  "train_minutes": 0.21,
+  "global_steps": 3,
+  "final_train_loss": 2.4987,
+  "val_loss_before": 2.7588,
+  "val_loss_after": 2.6574,
+  "val_perplexity_before": 15.781,
+  "val_perplexity_after": 14.259,
+  "best_checkpoint": "/kaggle/working/smoke/checkpoints/checkpoint-3"
+}

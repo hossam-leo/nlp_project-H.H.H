@@ -1,0 +1,33 @@
+{
+  "raw_stories": 30000,
+  "science_tail_found": 30000,
+  "science_templates": 15,
+  "subject_in_narrative": 138,
+  "unique_science_facts": 840,
+  "unique_science_subjects": 140,
+  "perplexity_available": true,
+  "classes": {
+    "KEEP": 24389,
+    "REVIEW": 5540,
+    "REMOVE": 71
+  },
+  "reasons": {
+    "short narrative": 2525,
+    "long narrative whose last sentence has no closing cue": 1974,
+    "unbalanced quotation marks": 607,
+    "very high base-model perplexity": 390,
+    "run-on text without punctuation": 100,
+    "narrative too short": 56,
+    "one sentence repeated": 52,
+    "garbled: same word repeated 4+ times in a row": 11,
+    "garbled: 2 repeated sentences": 5
+  },
+  "exact_duplicates": 0,
+  "near_duplicates_ge_0.6": 0,
+  "sample_size": 12000,
+  "train": 10800,
+  "validation": 1200,
+  "validation_overlap_with_v1_train": 0,
+  "train_overlap_with_v1_train": 881,
+  "seed": 42
+}

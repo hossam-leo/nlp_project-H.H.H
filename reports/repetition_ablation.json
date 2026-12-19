@@ -1,0 +1,27 @@
+{
+  "note": "Guards OFF: repetition_penalty=1.0, no_repeat_ngram_size=0; other settings as in the main evaluation.",
+  "eval_seed": 1234,
+  "n_prompts": 10,
+  "baseline_guards_off": {
+    "words": 73.7,
+    "distinct_1": 0.6468,
+    "distinct_2": 0.7741,
+    "repeated_trigram_ratio": 0.1864,
+    "arabic_share": 1.0,
+    "complete_ending": 0.7,
+    "keyword_recall": 0.375,
+    "train_8gram_copy_rate": 0.0,
+    "seconds": 10.579
+  },
+  "finetuned_guards_off": {
+    "words": 73.3,
+    "distinct_1": 0.8034,
+    "distinct_2": 0.9571,
+    "repeated_trigram_ratio": 0.0168,
+    "arabic_share": 0.9899,
+    "complete_ending": 1.0,
+    "keyword_recall": 0.7667,
+    "train_8gram_copy_rate": 0.0862,
+    "seconds": 9.683
+  }
+}
